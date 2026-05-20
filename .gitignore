@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Log files
+*.log
+
+# Test and local output directories
+test_data_dir/
+organized_images/
+test_emails.txt
+final_emails.txt
+
+# VS Code environment / local settings
+.vscode/
